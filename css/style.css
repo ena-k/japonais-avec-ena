@@ -325,3 +325,51 @@ tbody th { background: var(--paper); font-weight: 700; }
 .form-box { margin: 8px 0 12px; padding: 6px; background: var(--white); border: var(--line); border-radius: 16px 10px 18px 12px; box-shadow: 3px 3px 0 var(--ink); }
 .form-box iframe { display: block; width: 100%; height: 2300px; border: 0; }
 .small { font-size: 14px; }
+
+/* ---------- bandeau cookies (js/mesure.js) ---------- */
+
+.bandeau-cookies {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  z-index: 50;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 12px 14px;
+  background: var(--white);
+  border: var(--line);
+  border-radius: 16px 12px 17px 11px;
+  box-shadow: 4px 4px 0 var(--ink);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.bandeau-cookies p { margin: 0 0 10px; }
+.bandeau-cookies-boutons { display: flex; gap: 10px; }
+.bandeau-cookies-boutons button {
+  flex: 1 1 0;
+  min-height: 42px;
+  padding: 6px 12px;
+  background: var(--sun);
+  color: var(--ink);
+  border: var(--line);
+  border-radius: 13px 10px 14px 9px;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform .12s, box-shadow .12s;
+}
+.bandeau-cookies-boutons button:hover { transform: translate(1px, 1px); box-shadow: 2px 2px 0 var(--ink); }
+
+.site-footer .lien-cookies {
+  display: inline-block;
+  padding: 6px 0;
+  background: none;
+  border: 0;
+  color: var(--paper);
+  font: inherit;
+  cursor: pointer;
+}
+.site-footer .lien-cookies:hover { text-decoration: underline; }
